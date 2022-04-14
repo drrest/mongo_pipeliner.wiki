@@ -1,4 +1,4 @@
-ACTIONS available to use in MGR files:
+## ACTIONS available to use in MGR files:
 ------------------------------------------------------------------------------------------------------------------------------
 | ACTION            | DESCRIPTION                                                                                            |
 |-------------------|--------------------------------------------------------------------------------------------------------|
@@ -11,3 +11,5 @@ ACTIONS available to use in MGR files:
 | py_file           | Custom Python file code to run a couple of lines                                                       |
 | run_bash          | Run bash command                                                                                       |
 ------------------------------------------------------------------------------------------------------------------------------
+
+## All steps in MGR file can be fully customized and mixed with all of actions.
