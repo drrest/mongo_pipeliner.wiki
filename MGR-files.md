@@ -130,7 +130,7 @@ All steps in MGR file can be fully customized and mixed with all of actions.
  "command": "collMod",        // MongoDB Command to modify collection
  "command_body": "car_tmp",   // Collection name (in the case of command collMod, otherwise will contain value of command you provided)
  "args":{                     // refer to MongoDB manual and pymongo manual
-    "validator": {'$jsonSchema': ................. }},
+    "validator": {'$jsonSchema': <validator code> }},
     "validationLevel":"strict"
  }
 }]
@@ -166,7 +166,7 @@ All steps in MGR file can be fully customized and mixed with all of actions.
    "step_id": "1",
    "step_description":"Copy indexes from collection car to collection car_new",
    "action": "py_code",    // Action yo run short code
-   "code": "for name, index_info in mongo_client.car.index_information().items():\n    mongo_client.car_new.create_index(keys=index_info['key'], name=name)",   // Short Python script
+   "code": "for name, index_info in mongo_client.car.index_information().items():\n    mongo_client.car_new.create_index(keys=index_info['key'], name=name)",               // Short Python script
 }]
 ```
 ***
@@ -202,13 +202,13 @@ for example:
 [{
    "step_id": "1",
    "step_description": "all defined variables in this python file",
-   "action": "py_file",     // Action os execute python file
+   "action": "py_file",      // Action os execute python file
    "file": "file1.py"        // Will looking for file mig1.py in folder /migrations/mongo_versions
 },
 {
    "step_id": "2",
    "step_description": "can be accessed from this python file",
-   "action": "py_file",     // Action os execute python file
+   "action": "py_file",      // Action os execute python file
    "file": "file2.py"        // Will looking for file mig2.py in folder /migrations/mongo_versions
 }]
 ```
@@ -220,8 +220,8 @@ There is only example to understand, when you run the step “1” all variables
 [{
    "step_id": "1",
    "step_description":"Run bash command to list files in directory and store into file",
-   "run_bash": "run_bash",      // Run Bash command
-   "cmd": "ls -l > list_dir.txt"         // the body of command
+   "run_bash": "run_bash",            // Run Bash command
+   "cmd": "ls -l > list_dir.txt"      // the body of command
 }]
 ```
 
