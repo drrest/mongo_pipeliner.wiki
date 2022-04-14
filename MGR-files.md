@@ -171,7 +171,7 @@ All steps in MGR file can be fully customized and mixed with all of actions.
 ```
 ***
 
-## PYTHON FILE
+### PYTHON FILE
 Next STEP with execute of python file you provided in field file
 ```json
 [{
