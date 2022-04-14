@@ -12,4 +12,4 @@
 | run_bash          | Run bash command                                                                                       |
 ------------------------------------------------------------------------------------------------------------------------------
 
-## All steps in MGR file can be fully customized and mixed with all of actions.
+###  All steps in MGR file can be fully customized and mixed with all of actions.
