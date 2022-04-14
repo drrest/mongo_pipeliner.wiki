@@ -1,0 +1,1 @@
+--list ( -l )   -  will show all applied migrations with separated steps and descriptions
