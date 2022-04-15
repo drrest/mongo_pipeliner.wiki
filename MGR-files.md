@@ -202,14 +202,14 @@ for example:
 [{
    "step_id": "1",
    "step_description": "all defined variables in this python file",
-   "action": "py_file",      // Action os execute python file
-   "file": "file1.py"        // Will looking for file mig1.py in folder /migrations/mongo_versions
+   "action": "py_file",      // Action is execute python file
+   "file": "file1.py"        // Will looking for file file1.py in folder /migrations/mongo_versions
 },
 {
    "step_id": "2",
    "step_description": "can be accessed from this python file",
-   "action": "py_file",      // Action os execute python file
-   "file": "file2.py"        // Will looking for file mig2.py in folder /migrations/mongo_versions
+   "action": "py_file",      // Action is execute python file
+   "file": "file2.py"        // Will looking for file file2.py in folder /migrations/mongo_versions
 }]
 ```
 There is only example to understand, when you run the step “1” all variables you defined will be accessed from step “2”
